@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 import { createContext, useContext, useState, useEffect } from "react";
 import api from "../api";
 
@@ -202,7 +202,7 @@ export const useApp = () => {
   return ctx;
 };
 
-=======
+
 import { createContext, useContext, useState, useEffect } from "react";
 import api from "../api";
 
@@ -448,4 +448,3 @@ export const useApp = () => {
   return ctx;
 };
 
->>>>>>> 3817212 (Workshophub project frontend)
